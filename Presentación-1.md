@@ -102,3 +102,20 @@ Los investigadores obtienen los datos del repositorio UCI, luego aplicar diferen
 ![method2](https://prnt.sc/EUF6fRv19vb_)
 
 Por último se comparan los resultados de los algoritmos por cada técnica de Embeddingm utilizando las métricas Precision, Recall y Accuracy. Obteniendo como resultado la LSTM con mejor precisión: 0.985.
+
+## Evaluating the Effectiveness of Machine Learning Methods for Spam Detection [link](https://www.sciencedirect.com/science/article/pii/S1877050921013016)
+
+Los autores evalúan diferentes técnicas de ML para clasificar Spam, como NB, SVM, KNN, Arboles. Para ello realizan un preprocesamiento removiendo valores indefinidos, gaps, numeros, puntuaciones y stop words, aplican Lower Case, tokenizan con CountVectorizer y luego de entrenar los modelos, comparan con accuracy, precision, recall, F-Score y ROC.
+
+
+## SMS Spam Detection Using Machine Learning [link](https://iopscience.iop.org/article/10.1088/1742-6596/1797/1/012017/meta)
+
+La metodología propuesta es (1) una recolección de datos de Kaggle, (2) limpieza de los datos: remoción de espacios blancos, aplicar lowercase, remover las puntuaciones, tokenizar el mensaje, aplicar steamming, etc. (3) generar un conjunto de entrenamiento y testing, (4) vectorizar (embedding) utilizando TF-IDF, (5) predecir y evaluar.
+
+## Opinion spam detection using Deep Learning [link](https://ieeexplore.ieee.org/abstract/document/9566048)
+
+Los autores comparan las técnicas tradicionales de ML como SVM, RL, Bayes contra Redes Neuronales Convolucionales (CNN), además aplican embedding con uso de GloVe. Muestran una mejora sustancial del modelo en comparación de las tradicionales. 
+
+## Classification of Spam Emails through Hierarchical Clustering and Supervised Learning [link](https://www.researchgate.net/publication/341478405_Classification_of_Spam_Emails_through_Hierarchical_Clustering_and_Supervised_Learning)
+
+Los autores comparan los modelos LR, SVM, NB con los métodos de embedding TFIDF y Bag of Words.

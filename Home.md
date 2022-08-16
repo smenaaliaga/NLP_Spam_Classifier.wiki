@@ -68,4 +68,4 @@ Los resultados para las técnicas de Machine Learning se muestras a continuació
 
 Los resultados para Deep Learning fueron los siguientes.
 
-![DL](Polygondwanaland - King Gizzard and the Lizard Wizard)
+![DL](![image](https://static-02.hindawi.com/articles/cin/volume-2022/5211949/figures/5211949.fig.004.svgz))

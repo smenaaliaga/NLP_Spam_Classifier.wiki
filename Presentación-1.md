@@ -147,3 +147,9 @@ Se utiliza BERT Based Model para la comparación respecto a los otros. [link](ht
 ## Using BERT Encoding to Tackle the Mad-lib Attack in SMS Spam Detection [link](https://arxiv.org/abs/2107.06400)
 
 El autor utiliza una línea comparativa de los modelos de representación de documentos ampliamente conocidos (BoW y TFIDF) y los compara BERT, utilizando varios algoritmos de clasificación (Arboles de Decisión, kNN, SVM, RL, Naive Bayes, Multilayer Perceptron). Así evaluan los tres modelos de representación del texto junto con el mejor clasificador en base a los experimentos (SVM). Con los modelos clásicos obtuvieron un 94% Balanced Accuracy, mientras que con BERT se obtuvo un 96%.
+
+## Universal Spam Detection using Transfer Learning of BERT Model [link](https://arxiv.org/abs/2202.03480)
+
+El correo no deseado es un gran problema para casi todos los usuarios de Internet, ya que según las estadísticas, el 52 % de los participantes encuestados afirmaron que el correo no deseado era un problema importante [(Svadasu, et al.)](https://ieeexplore.ieee.org/document/8275931).
+
+Según Kaspersky Labs En promedio, el 45,56% del tráfico de correo global fue spam en 2021. [link](https://securelist.com/spam-and-phishing-in-2021/105713/)

@@ -14,6 +14,7 @@
 - Números a palabras : 100 dolares o cien dólares es lo mismo, pero para una máquina no lo es. Por lo tanto, para este trabajo se utiliza la librería num2word [link](https://num2word.com)
 - TF-IDF : Es una técnica utilizada en PNL, y consiste en evaluar la relevancia de una palabra para un documento en una colección de documentos y luego presenta la información en un vector unitario. 
 - WorldCloud : Utilizado para representar las palabras mas frecuentes, interesante para en AED. [link](https://github.com/amueller/word_cloud)
+- _Epoch_ en Redes Neuronales : Las épocas o _epoch_ se refiere a un ciclo a través del conjunto de datos de entrenamiento completo. Por lo general, el entrenamiento de la RN toma más de una épocas, así la RN puede generalizar mucho mejor.
 
 # Lecturas y referencias
 
@@ -64,3 +65,7 @@ El paso inicial es la recopilación de los datos, luego se realiza una exploraci
 Los resultados para las técnicas de Machine Learning se muestras a continuación.
 
 ![ML Results](https://static-02.hindawi.com/articles/cin/volume-2022/5211949/figures/5211949.fig.003.svgz)
+
+Los resultados para Deep Learning fueron los siguientes.
+
+![DL](Polygondwanaland - King Gizzard and the Lizard Wizard)

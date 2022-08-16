@@ -28,7 +28,7 @@ Word embedding es el nombre de un conjunto de modelos de lenguaje y técnicas de
 
 # Lecturas y referencias
 
-### (Video) Redes Transformer [link](https://www.youtube.com/watch?v=Wp8NocXW_C4)
+## (Video) Redes Transformer [link](https://www.youtube.com/watch?v=Wp8NocXW_C4)
 
 Redes transformer nacen con el desarrollo del Procesamiento del Lenguaje Natural (NLP).
 
@@ -58,19 +58,19 @@ Otra solución es transformar en cada palabra en una representación vectorial d
 
 Necesitamos una red aprenda a comprimir al texto a partir de las relaciones entre ellas, creando una representación vectorial más compacta según la representación, sin embargo, cada representación se especializará según el contexto por cual se entrena la red. Por lo tanto, la codificación desde una representación **One-Hot Encoding** a una más densa y con relaciones, se llama **Embedding** y se realiza a través de una red neuronal. Esto se logra a través de una red neuronal pre entrenada que cuenta ya con los mecanismo de obtención de relaciones para transferirlos a una proceso especializado, de aquí nace la idea de **Redes Transformer**.
 
-# (Lectura) SMS Spam Detection using Machine Learning and Deep Learning Techniques [link](https://www.hindawi.com/journals/cin/2022/5211949/)
+## (Lectura) SMS Spam Detection using Machine Learning and Deep Learning Techniques [link](https://www.hindawi.com/journals/cin/2022/5211949/)
 
 El objetivo del paper es determinar si un tweet es "spam" o "ham" y evaluar la emoción del tweet. 
 
 Para la detección de Spam, luego de utilizar el preprocesamiento, se utilizaron las técnicas de Machine Learning: Arboles de Decisión, Regresión Logística, Bayes Ingenuo Multinomial y Bernulli, SVM y Bosques Aleatorios, y de Deep Learning, se utilizaron: RNN, LSTM, BiLSTM y CNN. Luego se analiza en rendimiento de cada clasificador.
 
-## Metodología
+### Metodología
 
 El paso inicial es la recopilación de los datos, luego se realiza una exploración de los datos. Posteriormente se realizó en preprocesamiento de los datos, que incluye: (1) filtrado, (2) tokenización, (3) eliminación de palabras de detención y (4) stemming/lemmatización. Posteriormente se realiza una representación vectorial utilizando TF-IDF y Bag of Words
 
 ![img](https://static-02.hindawi.com/articles/cin/volume-2022/5211949/figures/5211949.fig.001.svgz)
 
-## Resultados
+### Resultados
 
 Los resultados para las técnicas de Machine Learning se muestras a continuación.
 
@@ -80,16 +80,14 @@ Los resultados para Deep Learning fueron los siguientes.
 
 ![dl_result](https://static-02.hindawi.com/articles/cin/volume-2022/5211949/figures/5211949.fig.004.svgz)
 
-# Analysis of Optimized Machine Learning and Deep Learning Techniques for Spam Detection [link](https://ieeexplore.ieee.org/abstract/document/9422508)
+## Analysis of Optimized Machine Learning and Deep Learning Techniques for Spam Detection [link](https://ieeexplore.ieee.org/abstract/document/9422508)
 
 La identificación de correo electrónico no deseado y no spam es una de las tareas más desafiantes tanto para los proveedores de servicios de correo electrónico como para los consumidores. Los spammers intentan difundir hechos engañosos a través de mensajes irritantes atrayendo la atención del usuario.
 
-# SMS Spam Detection using Machine Learning and Deep Learning Techniques [link](https://ieeexplore.ieee.org/abstract/document/9441783)
+## SMS Spam Detection using Machine Learning and Deep Learning Techniques [link](https://ieeexplore.ieee.org/abstract/document/9441783)
 
 Los investigadores obtienen los datos del repositorio UCI, luego aplicar diferentes técnicas de preprocesamiento de texto para limpiar el dataset, para luego aplicar técnicas de Embedding, luego se aplican las técnicas de ML: Naive Bayes, RL, kNN, Arboles, Bosques, SVM, y se utiliza el método de Deep Learning LSTM.
 
 ![method_2](https://prnt.sc/NSod6HyaxMxV)
 
 Por último se comparan los resultados de los algoritmos por cada técnica de Embeddingm utilizando las métricas Precision, Recall y Accuracy. Obteniendo como resultado la LSTM con mejor precisión: 0.985.
-
-# 

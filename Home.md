@@ -1,1 +1,1 @@
-Documentación del estado del arte y estudio de Procesamiento del Lenguaje Natural (PNL) y detección de SPAM, para el trabajo de consultoría de Mg. Estadística, 2022. 
+Documentación del estado del arte y estudio sobre el Procesamiento del Lenguaje Natural (PNL) y métodos de detección de SPAM, para el primer trabajo de consultoría de Mg. Estadística, 2022. 

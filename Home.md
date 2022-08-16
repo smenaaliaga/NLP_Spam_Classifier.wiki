@@ -1,3 +1,19 @@
+# Preguntas a contestar
+
+- ¿En qué consiste el método que utilizará? (Descripción de la Técnica a Implementar)
+- ¿En qué otras aplicaciones similares se ha aplicado? (Estado del Arte)
+- ¿Cuáles son sus supuestos y Alcances? (Supuestos y Alcances)
+- ¿Qué espera obtener como resultado al aplicarlo? (Resultados Esperados)
+
+# Hallazgos
+
+- PNL : Procesamiento del Lenguaje Natural
+- Detener palabras : Es una técnica de preprocesamiento para PNL que identifica las palabras de detención que ocurren con mayor frecuencia y que no dan ningún valor adicional al contexto.
+- _Stemming_ : Es un método para reducir la palabra, eliminando sufijos o prefijos para reducirla hastasu raíz (o en inglés a un _steam_).   
+- _Lemmatización_ : Es una forma de reducir la palabra al sinónimo raíz de una palabra, a diferencia del _Steaming_, reduce las palabras sinónimos a una única palabra de diccionario.
+- Números a palabras : 100 dolares o cien dólares es lo mismo, pero para una máquina no lo es. Por lo tanto, para este trabajo se utiliza la librería num2word [link](https://num2word.com)
+- TF-IDF : Es una técnica utilizada en PNL, y consiste en evaluar la relevancia de una palabra para un documento en una colección de documentos y luego presenta la información en un vector unitario. 
+
 # Lecturas y referencias
 
 ### (Video) Redes Transformer [link](https://www.youtube.com/watch?v=Wp8NocXW_C4)
@@ -22,10 +38,22 @@ Para procesar un texto, dicho texto se convierte en una representación numéric
 Las Redes Transformer orientadas a NLP buscan relacionar todas las palabras de un texto con todas, por lo tanto, se generan **vectores Querys** y **vectores Keys** de cada palabra, donde cada vector es una representación de cada palabra. Un vector Query busca la relación (vectorial) con todos los vectores Keys (todas las palabras de una oración), y aquellas palabras (vectores Keys) con mayor relación vectorial con la palabra analizada (uno de los vectores Query) son las que serán más importante en su contexto, generando así un **vector de Atención**. El resultado final se obtiene una matriz de atención de cada palabra con el resto de la oración. Por lo tanto, no importa lo lejos que este una palabra de otra, esta red logra a través de la matriz de atención resultante, encontrar la relación entre las palabras sin importar su distancia.
 
 
-# (Video) INTRO al Natural Language Processing (NLP) #1 - ¡De PALABRAS a VECTORES! [link](https://www.youtube.com/watch?v=Tg1MjMIVArc) ¿Qué es un EMBEDDING? [link](https://www.youtube.com/watch?v=RkYuH_K7Fx4)
+## (Video) INTRO al Natural Language Processing (NLP) #1 - ¡De PALABRAS a VECTORES! [link](https://www.youtube.com/watch?v=Tg1MjMIVArc) ¿Qué es un EMBEDDING? [link](https://www.youtube.com/watch?v=RkYuH_K7Fx4)
 
 Dado que los computadores y las redes neuronales solo trabajan con representaciones numéricas, una forma de transformar una palabra es asignándole un valor numérico aleatorio a cada palabra, si embargo, el primer inconveniente es que al asignarle un valor numérico aleatorio las palabras poseerán distancia entre ellas.
 
 Otra solución es transformar en cada palabra en una representación vectorial de dimensión igual al tamaño del vocabulario. Por lo tanto, cada palabra se representa en su propia dimensión, por lo que cada palabra estará geométricamente en la misma distancia que cualquier otra, esta solución es conocida como **One-Hot Encoding**. Sin embargo, este método se vuelve ineficiente cuando tenemos vocabularios demasiados extensos, además, sabemos que existen relaciones entre palabras que perfectamente están más cercanas que otras.
 
-Necesitamos una red aprenda a comprimir al texto a partir de las relaciones entre ellas, creando una representación vectorial según la representación 
+Necesitamos una red aprenda a comprimir al texto a partir de las relaciones entre ellas, creando una representación vectorial más compacta según la representación, sin embargo, cada representación se especializará según el contexto por cual se entrena la red. Por lo tanto, la codificación desde una representación **One-Hot Encoding** a una más densa y con relaciones, se llama **Embedding** y se realiza a través de una red neuronal. Esto se logra a través de una red neuronal pre entrenada que cuenta ya con los mecanismo de obtención de relaciones para transferirlos a una proceso especializado, de aquí nace la idea de **Redes Transformer**.
+
+# (Lectura) SMS Spam Detection using Machine Learning and Deep Learning Techniques [link](https://www.hindawi.com/journals/cin/2022/5211949/)
+
+El objetivo del paper es determinar si un tweet es "spam" o "ham" y evaluar la emoción del tweet. 
+
+Para la detección de Spam luego de utilizar el preprocesamiento es utilizar Arboles de Decisión, Regresión Logística, Bayes Ingenuo Multinomial y Bernulli, SVM y Bosques Aleatorios. Luego se analiza en rendimiento de cada clasificador.
+
+## Metodología
+
+El paso inicial es la recopilación de los datos, luego se realiza una exploración de los datos. Posteriormente se realizó en preprocesamiento de los datos, que incluye: (1) filtrado, (2) tokenización, (3) eliminación de palabras de detención y (4) stemming/lemmatización. Posteriormente se realiza una representación vectorial utilizando TF-IDF y Bag of Words
+
+![](https://www.hindawi.com/journals/cin/2022/5211949/fig1/)

@@ -103,5 +103,5 @@ Los investigadores obtienen los datos del repositorio UCI, luego aplicar diferen
 
 Por último se comparan los resultados de los algoritmos por cada técnica de Embeddingm utilizando las métricas Precision, Recall y Accuracy. Obteniendo como resultado la LSTM con mejor precisión: 0.985.
 
-# A Spam Transformer Model for SMS Spam Detection
+
 

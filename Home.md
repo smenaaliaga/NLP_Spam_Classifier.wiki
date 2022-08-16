@@ -13,6 +13,7 @@
 - _Lemmatización_ : Es una forma de reducir la palabra al sinónimo raíz de una palabra, a diferencia del _Steaming_, reduce las palabras sinónimos a una única palabra de diccionario.
 - Números a palabras : 100 dolares o cien dólares es lo mismo, pero para una máquina no lo es. Por lo tanto, para este trabajo se utiliza la librería num2word [link](https://num2word.com)
 - TF-IDF : Es una técnica utilizada en PNL, y consiste en evaluar la relevancia de una palabra para un documento en una colección de documentos y luego presenta la información en un vector unitario. 
+- WorldCloud : Utilizado para representar las palabras mas frecuentes, interesante para en AED. [link](https://github.com/amueller/word_cloud)
 
 # Lecturas y referencias
 
@@ -50,10 +51,16 @@ Necesitamos una red aprenda a comprimir al texto a partir de las relaciones entr
 
 El objetivo del paper es determinar si un tweet es "spam" o "ham" y evaluar la emoción del tweet. 
 
-Para la detección de Spam luego de utilizar el preprocesamiento es utilizar Arboles de Decisión, Regresión Logística, Bayes Ingenuo Multinomial y Bernulli, SVM y Bosques Aleatorios. Luego se analiza en rendimiento de cada clasificador.
+Para la detección de Spam, luego de utilizar el preprocesamiento, se utilizaron las técnicas de Machine Learning: Arboles de Decisión, Regresión Logística, Bayes Ingenuo Multinomial y Bernulli, SVM y Bosques Aleatorios, y de Deep Learning, se utilizaron: RNN, LSTM, BiLSTM y CNN. Luego se analiza en rendimiento de cada clasificador.
 
 ## Metodología
 
 El paso inicial es la recopilación de los datos, luego se realiza una exploración de los datos. Posteriormente se realizó en preprocesamiento de los datos, que incluye: (1) filtrado, (2) tokenización, (3) eliminación de palabras de detención y (4) stemming/lemmatización. Posteriormente se realiza una representación vectorial utilizando TF-IDF y Bag of Words
 
 ![img](https://static-02.hindawi.com/articles/cin/volume-2022/5211949/figures/5211949.fig.001.svgz)
+
+## Resultados
+
+Los resultados para las técnicas de Machine Learning se muestras a continuación.
+
+![ML Results](https://static-02.hindawi.com/articles/cin/volume-2022/5211949/figures/5211949.fig.003.svgz)

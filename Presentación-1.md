@@ -97,11 +97,8 @@ La identificación de correo electrónico no deseado y no spam es una de las tar
 
 ## SMS Spam Detection using Machine Learning and Deep Learning Techniques [link](https://ieeexplore.ieee.org/abstract/document/9441783)
 
-Los investigadores obtienen los datos del repositorio UCI, luego aplicar diferentes técnicas de preprocesamiento de texto para limpiar el dataset, para luego aplicar técnicas de Embedding, luego se aplican las técnicas de ML: Naive Bayes, RL, kNN, Arboles, Bosques, SVM, y se utiliza el método de Deep Learning LSTM.
+Los investigadores obtienen los datos del repositorio UCI, luego aplicar diferentes técnicas de preprocesamiento de texto para limpiar el dataset, para luego aplicar técnicas de Embedding (Count Vectorizer, TF-IDF y Hashing Vectorizer), luego se aplican las técnicas de ML: Naive Bayes, RL, kNN, Arboles, Bosques, SVM, y se utiliza el método de Deep Learning LSTM.
 
 ![method2](https://prnt.sc/EUF6fRv19vb_)
 
 Por último se comparan los resultados de los algoritmos por cada técnica de Embeddingm utilizando las métricas Precision, Recall y Accuracy. Obteniendo como resultado la LSTM con mejor precisión: 0.985.
-
-
-

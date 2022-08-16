@@ -56,4 +56,4 @@ Para la detección de Spam luego de utilizar el preprocesamiento es utilizar Arb
 
 El paso inicial es la recopilación de los datos, luego se realiza una exploración de los datos. Posteriormente se realizó en preprocesamiento de los datos, que incluye: (1) filtrado, (2) tokenización, (3) eliminación de palabras de detención y (4) stemming/lemmatización. Posteriormente se realiza una representación vectorial utilizando TF-IDF y Bag of Words
 
-![](https://www.hindawi.com/journals/cin/2022/5211949/fig1/)
+![img](https://www.hindawi.com/journals/cin/2022/5211949/fig1/)

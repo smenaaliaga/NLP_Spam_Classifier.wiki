@@ -69,3 +69,17 @@ Los resultados para las técnicas de Machine Learning se muestras a continuació
 Los resultados para Deep Learning fueron los siguientes.
 
 ![dl_result](https://static-02.hindawi.com/articles/cin/volume-2022/5211949/figures/5211949.fig.004.svgz)
+
+# Analysis of Optimized Machine Learning and Deep Learning Techniques for Spam Detection [link](https://ieeexplore.ieee.org/abstract/document/9422508)
+
+La identificación de correo electrónico no deseado y no spam es una de las tareas más desafiantes tanto para los proveedores de servicios de correo electrónico como para los consumidores. Los spammers intentan difundir hechos engañosos a través de mensajes irritantes atrayendo la atención del usuario.
+
+# SMS Spam Detection using Machine Learning and Deep Learning Techniques [link](https://ieeexplore.ieee.org/abstract/document/9441783)
+
+Los investigadores obtienen los datos del repositorio UCI, luego aplicar diferentes técnicas de preprocesamiento de texto para limpiar el dataset, para luego aplicar técnicas de Embedding, luego se aplican las técnicas de ML: Naive Bayes, RL, kNN, Arboles, Bosques, SVM, y se utiliza el método de Deep Learning LSTM.
+
+![method_2](https://prnt.sc/NSod6HyaxMxV)
+
+Por último se comparan los resultados de los algoritmos por cada técnica de Embeddingm utilizando las métricas Precision, Recall y Accuracy. Obteniendo como resultado la LSTM con mejor precisión: 0.985.
+
+# 

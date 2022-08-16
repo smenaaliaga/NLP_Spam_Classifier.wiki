@@ -24,8 +24,19 @@
 
 Word embedding es el nombre de un conjunto de modelos de lenguaje y técnicas de aprendizaje en procesamiento del lenguaje natural (PLN) en donde las palabras o frases del lenguaje natural son representadas como vectores de números reales. [link](https://es.wikipedia.org/wiki/Word_embedding)
 
+- CountVectorizer : Es una técnica para convertir texto en números
+
 - TF-IDF : Es una técnica utilizada en PNL, y consiste en evaluar la relevancia de una palabra para un documento en una colección de documentos y luego presenta la información en un vector unitario. 
 
+- Word2Vec
+
+- GloVe : Es un método de aprendizaje no supervisado para obtener representación de palabras a vectores. [link docu](https://nlp.stanford.edu/projects/glove/)
+
+- ELMo
+
+- BERT
+
+* La principal diferencia anterior es una consecuencia del hecho de que Word2vec y Glove no tienen en cuenta el orden de las palabras en su entrenamiento: ELMo y BERT tienen en cuenta el orden de las palabras (ELMo usa LSTMS; BERT utiliza Transformer, un modelo basado en la atención con codificaciones posicionales para representar las posiciones de las palabras).
 # Lecturas y referencias
 
 ## (Video) Redes Transformer [link](https://www.youtube.com/watch?v=Wp8NocXW_C4)
@@ -91,3 +102,6 @@ Los investigadores obtienen los datos del repositorio UCI, luego aplicar diferen
 ![method2](https://prnt.sc/EUF6fRv19vb_)
 
 Por último se comparan los resultados de los algoritmos por cada técnica de Embeddingm utilizando las métricas Precision, Recall y Accuracy. Obteniendo como resultado la LSTM con mejor precisión: 0.985.
+
+# A Spam Transformer Model for SMS Spam Detection
+

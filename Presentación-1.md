@@ -143,3 +143,7 @@ Se utilizó el modelo BiLSTM para ser comparado con los modelos kNN y Naivy Baye
 El transformador BERT es un modelo preentrenado publicado por Google AI language. Utiliza modelos de atención para aprender la relación contextual entre las palabras en una oración. Consta principalmente de dos partes: un codificador que codifica el texto de entrada y un decodificador para el resultado de salida basado en la tarea
 
 Se utiliza BERT Based Model para la comparación respecto a los otros. [link](https://huggingface.co/models?filter=bert)
+
+## Using BERT Encoding to Tackle the Mad-lib Attack in SMS Spam Detection [link](https://arxiv.org/abs/2107.06400)
+
+El autor utiliza una línea comparativa de los modelos de representación de documentos ampliamente conocidos (BoW y TFIDF) y los compara BERT, utilizando varios algoritmos de clasificación (Arboles de Decisión, kNN, SVM, RL, Naive Bayes, Multilayer Perceptron). Así evaluan los tres modelos de representación del texto junto con el mejor clasificador en base a los experimentos (SVM). Con los modelos clásicos obtuvieron un 94% Balanced Accuracy, mientras que con BERT se obtuvo un 96%.

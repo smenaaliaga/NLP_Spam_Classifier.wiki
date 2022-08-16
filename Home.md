@@ -8,13 +8,23 @@
 # Hallazgos
 
 - PNL : Procesamiento del Lenguaje Natural
+- _Epoch_ en Redes Neuronales : Las épocas o _epoch_ se refiere a un ciclo a través del conjunto de datos de entrenamiento completo. Por lo general, el entrenamiento de la RN toma más de una épocas, así la RN puede generalizar mucho mejor.
+
+## Preprocesamiento de los datos 
+
 - Detener palabras : Es una técnica de preprocesamiento para PNL que identifica las palabras de detención que ocurren con mayor frecuencia y que no dan ningún valor adicional al contexto.
 - _Stemming_ : Es un método para reducir la palabra, eliminando sufijos o prefijos para reducirla hastasu raíz (o en inglés a un _steam_).   
 - _Lemmatización_ : Es una forma de reducir la palabra al sinónimo raíz de una palabra, a diferencia del _Steaming_, reduce las palabras sinónimos a una única palabra de diccionario.
 - Números a palabras : 100 dolares o cien dólares es lo mismo, pero para una máquina no lo es. Por lo tanto, para este trabajo se utiliza la librería num2word [link](https://num2word.com)
-- TF-IDF : Es una técnica utilizada en PNL, y consiste en evaluar la relevancia de una palabra para un documento en una colección de documentos y luego presenta la información en un vector unitario. 
+
 - WorldCloud : Utilizado para representar las palabras mas frecuentes, interesante para en AED. [link](https://github.com/amueller/word_cloud)
-- _Epoch_ en Redes Neuronales : Las épocas o _epoch_ se refiere a un ciclo a través del conjunto de datos de entrenamiento completo. Por lo general, el entrenamiento de la RN toma más de una épocas, así la RN puede generalizar mucho mejor.
+
+
+## Embeding
+
+Word embedding es el nombre de un conjunto de modelos de lenguaje y técnicas de aprendizaje en procesamiento del lenguaje natural (PLN) en donde las palabras o frases del lenguaje natural son representadas como vectores de números reales. [link](https://es.wikipedia.org/wiki/Word_embedding)
+
+- TF-IDF : Es una técnica utilizada en PNL, y consiste en evaluar la relevancia de una palabra para un documento en una colección de documentos y luego presenta la información en un vector unitario. 
 
 # Lecturas y referencias
 

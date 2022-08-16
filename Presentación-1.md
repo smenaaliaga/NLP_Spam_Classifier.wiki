@@ -20,6 +20,10 @@
 - WorldCloud : Utilizado para representar las palabras mas frecuentes, interesante para en AED. [link](https://github.com/amueller/word_cloud)
 
 
+## SESGOS!
+
+- Sesgos en BERT [link](https://huggingface.co/bert-base-cased)
+
 ## Embeding
 
 Word embedding es el nombre de un conjunto de modelos de lenguaje y técnicas de aprendizaje en procesamiento del lenguaje natural (PLN) en donde las palabras o frases del lenguaje natural son representadas como vectores de números reales. [link](https://es.wikipedia.org/wiki/Word_embedding)
@@ -119,3 +123,23 @@ Los autores comparan las técnicas tradicionales de ML como SVM, RL, Bayes contr
 ## Classification of Spam Emails through Hierarchical Clustering and Supervised Learning [link](https://www.researchgate.net/publication/341478405_Classification_of_Spam_Emails_through_Hierarchical_Clustering_and_Supervised_Learning)
 
 Los autores comparan los modelos LR, SVM, NB con los métodos de embedding TFIDF y Bag of Words.
+
+## Spam Email Detection Using Deep Learning Techniques [link](https://www.sciencedirect.com/science/article/pii/S1877050921007493)
+
+### Metodología
+
+Los investigadores obtuvieron los datos de dos diferentes fuentes.
+
+Realizaron una exploración de los datos.
+
+Limpiaron los datos eliminando las palabras vacías utilizndo la biblioteca Sklearn, se extrajeron los signos de puntuación, se mantuvo el texto en Mayuscula dado que podría ser indicio de SPAM.
+
+Se utilizó herramientas de tokenización de Keras y luego se vectorizó con las misma libreria utilizando TFIDF, y se codificó SPAM = 1 y HAM = 0.
+
+Se utilizó el modelo BiLSTM para ser comparado con los modelos kNN y Naivy Bayes.
+
+### BERT
+
+El transformador BERT es un modelo preentrenado publicado por Google AI language. Utiliza modelos de atención para aprender la relación contextual entre las palabras en una oración. Consta principalmente de dos partes: un codificador que codifica el texto de entrada y un decodificador para el resultado de salida basado en la tarea
+
+Se utiliza BERT Based Model para la comparación respecto a los otros. [link](https://huggingface.co/models?filter=bert)

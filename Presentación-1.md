@@ -12,22 +12,29 @@ El método a implementar se basa en:
 
 - ¿En qué otras aplicaciones similares se ha aplicado? (Estado del Arte)
 
-Los métodos de clasificación de SPAM tradicionales utilizan un preprocesamiento de los textos : Filtros, lowecase, Tokenización, eliminar Palabras de Detención / vacias, extracción de signos de puntuación, aplicación de Stemming y lemmatización, posteriormente vectorizan utilizando Bago of Words, TF-IDF y/o CountVectorizer. Para luego aplicar un modelos clásicos de Machine Learning de clasificación (Arboles, SVM, NB, RL, kNN, bosques, perceptron).
-- https://www.hindawi.com/journals/cin/2022/5211949/
-- https://ieeexplore.ieee.org/abstract/document/9441783
-- https://www.sciencedirect.com/science/article/pii/S1877050921013016
-- https://iopscience.iop.org/article/10.1088/1742-6596/1797/1/012017/meta
-- https://www.researchgate.net/publication/341478405_Classification_of_Spam_Emails_through_Hierarchical_Clustering_and_Supervised_Learning
+La idea de comparar modelos de _embedding_ y de clasificación de SPAM para evaluar sus rendimientos no es nueva, hay abundante literatura en que los investigadores, principalmente en el mundo del Machine Learning, comparan los resultados entre sus modelos y los resultados de otro autores, para obtener así rendimiento más elevados, acercándose muchas veces a un 100% de exactitud según la métrica elegida. 
 
-Otros autores han utilizado métodos más modernos de embedding para la clasificación de SPAM con uso de BERT [1] [2] y lo han utilizado para comparar el rendimiento con los métodos de embedding tradicional [2] [3], para posteriormente clasificar utilizando métodos tradicionales de ML o Deep Learning.
+Los modelos tradicionales de __embedding__ tal como **TF-IDF**, **Bag of Words** o **Count Vectorizer** suelen ser los mas abordados en la literatura, variando principalmente en el modelo seleccionado o los pasos de preprocesamiento del texto (Stop Word, LowerCase, Stemming, Lemmatización), y comparando sus resultados con diferentes modelos de Machine Learning como Decision Tree, Naive Bayes, Logistic Regression, SVM, etc. [1] [2] [3] [4] [5]. Sin embargo, los recientes avances en Deep Learning y métodos de Natural language processing han incorporado nuevas formas de representación del texto como el famoso modelo **BERT**, permitiendo a los investigadores entrenar y comparar modelos más potentes [6] [7] [8] [9].
 
-- [1] https://arxiv.org/abs/2202.03480
-- [2] https://arxiv.org/abs/2206.02443
-- [2] https://www.sciencedirect.com/science/article/pii/S1877050921007493
-- [3] https://arxiv.org/abs/2107.06400
+- [1] https://www.hindawi.com/journals/cin/2022/5211949/
+- [2] https://ieeexplore.ieee.org/abstract/document/9441783
+- [3] https://www.sciencedirect.com/science/article/pii/S1877050921013016
+- [4] https://iopscience.iop.org/article/10.1088/1742-6596/1797/1/012017/meta
+- [5] https://www.researchgate.net/publication/341478405_Classification_of_Spam_Emails_through_Hierarchical_Clustering_and_Supervised_Learning
+
+- [6] https://arxiv.org/abs/2202.03480
+- [7] https://arxiv.org/abs/2206.02443
+- [8] https://www.sciencedirect.com/science/article/pii/S1877050921007493
+- [9] https://arxiv.org/abs/2107.06400
+
+Nuestra propuesta consiste en comparar los métodos tradicionales de _embedding_ con los más avanzados de PNL como BERT y comparar sus rendimiento con el uso de diferentes modelos de clasificación de Machine Learning y Deep Learning, obteniendo una matriz de doble entrada de cada modelo con su métrica.
 
 - ¿Cuáles son sus supuestos y Alcances? (Supuestos y Alcances)
+
+
 - ¿Qué espera obtener como resultado al aplicarlo? (Resultados Esperados)
+
+
 
 # Hallazgos
 

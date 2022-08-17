@@ -1,7 +1,31 @@
 # Preguntas a contestar
 
 - ¿En qué consiste el método que utilizará? (Descripción de la Técnica a Implementar)
+
+El método a implementar se basa en:
+
+1. Recopilación de los datos
+2. Preprocesamiento de los datos
+- Filtros
+- Tokenizacion
+- Remover 
+
 - ¿En qué otras aplicaciones similares se ha aplicado? (Estado del Arte)
+
+Los métodos de clasificación de SPAM tradicionales utilizan un preprocesamiento de los textos : Filtros, lowecase, Tokenización, eliminar Palabras de Detención / vacias, extracción de signos de puntuación, aplicación de Stemming y lemmatización, posteriormente vectorizan utilizando Bago of Words, TF-IDF y/o CountVectorizer. Para luego aplicar un modelos clásicos de Machine Learning de clasificación (Arboles, SVM, NB, RL, kNN, bosques, perceptron).
+https://www.hindawi.com/journals/cin/2022/5211949/
+https://ieeexplore.ieee.org/abstract/document/9441783
+https://www.sciencedirect.com/science/article/pii/S1877050921013016
+https://iopscience.iop.org/article/10.1088/1742-6596/1797/1/012017/meta
+https://www.researchgate.net/publication/341478405_Classification_of_Spam_Emails_through_Hierarchical_Clustering_and_Supervised_Learning
+
+Otros autores han utilizado métodos más modernos de embedding para la clasificación de SPAM con uso de BERT [1] [2] y lo han utilizado para comparar el rendimiento con los métodos de embedding tradicional [2] [3], para posteriormente clasificar utilizando métodos tradicionales de ML o Deep Learning.
+
+[1] https://arxiv.org/abs/2202.03480
+[2] https://arxiv.org/abs/2206.02443
+[2] https://www.sciencedirect.com/science/article/pii/S1877050921007493
+[3] https://arxiv.org/abs/2107.06400
+
 - ¿Cuáles son sus supuestos y Alcances? (Supuestos y Alcances)
 - ¿Qué espera obtener como resultado al aplicarlo? (Resultados Esperados)
 

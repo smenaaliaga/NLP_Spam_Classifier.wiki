@@ -153,3 +153,9 @@ El autor utiliza una línea comparativa de los modelos de representación de doc
 El correo no deseado es un gran problema para casi todos los usuarios de Internet, ya que según las estadísticas, el 52 % de los participantes encuestados afirmaron que el correo no deseado era un problema importante [(Svadasu, et al.)](https://ieeexplore.ieee.org/document/8275931).
 
 Según Kaspersky Labs En promedio, el 45,56% del tráfico de correo global fue spam en 2021. [link](https://securelist.com/spam-and-phishing-in-2021/105713/)
+
+Hay principalmente dos tipos de BERT que son BERT base y BERT grande, el BERT base consta de una pila de 12 codificadores del modelo Transformer uno encima del otro y un tamaño oculto de 768, mientras que el BERT grande consta de una pila de 24 codificadores.
+
+Para construir un detector de spam efectivo, ajustamos la base de BERT agregando una capa de clasificación completamente conectada sobre el modelo preentrenado de BERT como se muestra en la figura 3, luego tomamos la salida del codificador final y la alimentamos a una sola capa completamente conectada. para realizar una tarea de clasificación binaria, este proceso se denomina ajuste fino del modelo BERT, la entrada de nuestra capa de clasificación es el estado oculto y la salida es el resultado de la clasificación, ya sea spam o jamón.
+
+![bert_classifier](https://prnt.sc/LI6XQeIndoIU)

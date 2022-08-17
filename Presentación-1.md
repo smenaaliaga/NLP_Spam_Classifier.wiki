@@ -97,7 +97,7 @@ Otra solución es transformar en cada palabra en una representación vectorial d
 
 Necesitamos una red aprenda a comprimir al texto a partir de las relaciones entre ellas, creando una representación vectorial más compacta según la representación, sin embargo, cada representación se especializará según el contexto por cual se entrena la red. Por lo tanto, la codificación desde una representación **One-Hot Encoding** a una más densa y con relaciones, se llama **Embedding** y se realiza a través de una red neuronal. Esto se logra a través de una red neuronal pre entrenada que cuenta ya con los mecanismo de obtención de relaciones para transferirlos a una proceso especializado, de aquí nace la idea de **Redes Transformer**.
 
-## (Lectura) SMS Spam Detection using Machine Learning and Deep Learning Techniques [link](https://www.hindawi.com/journals/cin/2022/5211949/)
+## (Lectura) Real-Time Twitter Spam Detection and Sentiment Analysis using Machine Learning and Deep Learning Techniques [link](https://www.hindawi.com/journals/cin/2022/5211949/)
 
 El objetivo del paper es determinar si un tweet es "spam" o "ham" y evaluar la emoción del tweet. 
 

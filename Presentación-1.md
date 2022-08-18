@@ -14,20 +14,26 @@ El método a implementar se basa en:
 
 La idea de comparar modelos de _embedding_ y de clasificación de SPAM para evaluar sus rendimientos no es nueva, hay abundante literatura en que los investigadores, principalmente en el mundo del Machine Learning, comparan los resultados entre sus modelos y los resultados de otro autores, para obtener así rendimiento más elevados, acercándose muchas veces a un 100% de exactitud según la métrica elegida. 
 
-Los modelos tradicionales de __embedding__ tal como **TF-IDF**, **Bag of Words** o **Count Vectorizer** suelen ser los mas abordados en la literatura, variando principalmente en el modelo seleccionado o los pasos de preprocesamiento del texto (Stop Word, LowerCase, Stemming, Lemmatización), y comparando sus resultados con diferentes modelos de Machine Learning como Decision Tree, Naive Bayes, Logistic Regression, SVM, etc. [1] [2] [3] [4] [5]. Sin embargo, los recientes avances en Deep Learning y métodos de Natural language processing han incorporado nuevas formas de representación del texto como el famoso modelo **BERT**, permitiendo a los investigadores entrenar y comparar modelos más potentes [6] [7] [8] [9].
+Los modelos tradicionales de __embedding__ tal como **TF-IDF**, **Bag of Words** o **Count Vectorizer** suelen ser los mas abordados en la literatura, variando principalmente en el modelo seleccionado o los pasos de preprocesamiento del texto (Stop Word, LowerCase, Stemming, Lemmatización), y comparando sus resultados con diferentes modelos de Machine Learning [1] [2] [3] [4] y Deep Learning [5]. Sin embargo, los recientes avances en Deep Learning y métodos de Natural language processing han incorporado nuevas formas de representación del texto como el famoso modelo **BERT**, permitiendo a los investigadores entrenar y comparar modelos más potentes [6] [7] [8] [9].
 
-- [1] https://www.hindawi.com/journals/cin/2022/5211949/
-- [2] https://ieeexplore.ieee.org/abstract/document/9441783
-- [3] https://www.sciencedirect.com/science/article/pii/S1877050921013016
-- [4] https://iopscience.iop.org/article/10.1088/1742-6596/1797/1/012017/meta
-- [5] https://www.researchgate.net/publication/341478405_Classification_of_Spam_Emails_through_Hierarchical_Clustering_and_Supervised_Learning
+- [1] Rodrigues, A. P., Fernandes, R., Aakash, A., Abhishek, B., Shetty, A., Atul, K., Lakshmanna, K., Shafi, R. M. "Real-Time Twitter Spam Detection and Sentiment Analysis using Machine Learning and Deep Learning Techniques". Computational Intelligence and Neuroscience, 2022. 
 
-- [6] https://arxiv.org/abs/2202.03480
-- [7] https://arxiv.org/abs/2206.02443
-- [8] https://www.sciencedirect.com/science/article/pii/S1877050921007493
-- [9] https://arxiv.org/abs/2107.06400
+- [2] Kontsewaya, Y., Antonov, E., Artamonov, A. (2021). "Evaluating the Effectiveness of Machine Learning Methods for Spam Detection." Procedia Computer Science, 190, 479–486. 
 
-Nuestra propuesta consiste en comparar los métodos tradicionales de _embedding_ con los más avanzados de PNL como BERT y comparar sus rendimiento con el uso de diferentes modelos de clasificación de Machine Learning y Deep Learning, obteniendo una matriz de doble entrada de cada modelo con su métrica.
+- [3] Wang, G., Lu, T., Yin, H., Liu, B., Zeng, X., Dong, P., Li, W., Zhang, C., Zhou, J. (2021). "SMS Spam Detection Using Machine Learning." Journal of Physics: Conference Series, 1797(1), 012017.
+
+- [4] J’anez-Martino, F., FIDALGO, E., Gonz’alez-Mart’inez, S.,Velasco-Mata, J. (2020). "Classification of Spam Emails through Hierarchical Clustering and Supervised Learning."
+
+- [5] Gadde, S., Lakshmanarao, A., Satyanarayana, S. (2021). "SMS Spam Detection using Machine Learning and Deep Learning Techniques." 2021 7th International Conference on Advanced Computing and Communication Systems, ICACCS 2021, 358–362. 
+
+- [6] Tida, V. S., Hsu, S. H. (2022). "Universal Spam Detection using Transfer Learning of BERT Model." Proceedings of the 55th Hawaii International Conference on System Sciences.
+
+- [7] Sahmoud, T., Mikki, Dr. M. (2022). "Spam Detection Using BERT."
+
+- [8] AbdulNabi, I., Yaseen, Q. (2021). "Spam Email Detection Using Deep Learning Techniques." Procedia Computer Science, 184, 853–858.
+
+- [9] Rojas-Galeano, S. (2021). "Using BERT Encoding to Tackle the Mad-lib Attack in SMS Spam Detection." 
+
 
 - ¿Cuáles son sus supuestos y Alcances? (Supuestos y Alcances)
 

@@ -16,11 +16,11 @@ La idea de comparar modelos de _embedding_ y de clasificación de SPAM para eval
 
 Los modelos tradicionales de __embedding__ tal como **TF-IDF**, **Bag of Words** o **Count Vectorizer** suelen ser los mas abordados en la literatura, variando principalmente en el modelo seleccionado o los pasos de preprocesamiento del texto (Stop Word, LowerCase, Stemming, Lemmatización), y comparando sus resultados con diferentes modelos de Machine Learning [1] [2] [3] [4] y Deep Learning [5]. Sin embargo, los recientes avances en Deep Learning y métodos de Natural language processing han incorporado nuevas formas de representación del texto como el famoso modelo **BERT**, permitiendo a los investigadores entrenar y comparar modelos más potentes [6] [7] [8] [9].
 
-- [1] Rodrigues, A. P., Fernandes, R., Aakash, A., Abhishek, B., Shetty, A., Atul, K., Lakshmanna, K., Shafi, R. M. "Real-Time Twitter Spam Detection and Sentiment Analysis using Machine Learning and Deep Learning Techniques". Computational Intelligence and Neuroscience, 2022. 
+[1] Rodrigues, A. P., Fernandes, R., Aakash, A., Abhishek, B., Shetty, A., Atul, K., Lakshmanna, K., Shafi, R. M. "Real-Time Twitter Spam Detection and Sentiment Analysis using Machine Learning and Deep Learning Techniques". Computational Intelligence and Neuroscience, 2022. 
 
-- [2] Kontsewaya, Y., Antonov, E., Artamonov, A. (2021). "Evaluating the Effectiveness of Machine Learning Methods for Spam Detection." Procedia Computer Science, 190, 479–486. 
+[2] Kontsewaya, Y., Antonov, E., Artamonov, A. (2021). "Evaluating the Effectiveness of Machine Learning Methods for Spam Detection." Procedia Computer Science, 190, 479–486. 
 
-- [3] Wang, G., Lu, T., Yin, H., Liu, B., Zeng, X., Dong, P., Li, W., Zhang, C., Zhou, J. (2021). "SMS Spam Detection Using Machine Learning." Journal of Physics: Conference Series, 1797(1), 012017.
+[3] Wang, G., Lu, T., Yin, H., Liu, B., Zeng, X., Dong, P., Li, W., Zhang, C., Zhou, J. (2021). "SMS Spam Detection Using Machine Learning." Journal of Physics: Conference Series, 1797(1), 012017.
 
 - [4] J’anez-Martino, F., FIDALGO, E., Gonz’alez-Mart’inez, S.,Velasco-Mata, J. (2020). "Classification of Spam Emails through Hierarchical Clustering and Supervised Learning."
 

@@ -1,6 +1,6 @@
 # Preguntas a contestar
 
-### ¿En qué consiste el método que utilizará? (Descripción de la Técnica a Implementar)
+## ¿En qué consiste el método que utilizará? (Descripción de la Técnica a Implementar)
 
 El método a implementar se basa en:
 
@@ -10,7 +10,7 @@ El método a implementar se basa en:
 - Tokenizacion
 - Remover 
 
-### ¿En qué otras aplicaciones similares se ha aplicado? (Estado del Arte)
+## ¿En qué otras aplicaciones similares se ha aplicado? (Estado del Arte)
 
 La idea de comparar modelos de _embedding_ y de clasificación de SPAM para evaluar sus rendimientos no es nueva, hay abundante literatura en que los investigadores, principalmente en el mundo del _Machine Learning_, comparan los resultados entre sus modelos y los resultados de otro autores, para obtener así rendimiento más elevados, acercándose muchas veces a un 100% de exactitud según la métrica elegida. 
 
@@ -35,10 +35,12 @@ Los modelos tradicionales de _embedding_ tal como **TF-IDF**, **Bag of Words** o
 [9] Rojas-Galeano, S. (2021). "Using BERT Encoding to Tackle the Mad-lib Attack in SMS Spam Detection." 
 
 
-### ¿Cuáles son sus supuestos y Alcances? (Supuestos y Alcances)
+## ¿Cuáles son sus supuestos y Alcances? (Supuestos y Alcances)
+
+- El preprocesamiento del texto en los métodos de embedding tradicional deben ser más intensivos que los basados en BERT, debido que este último toma "atención" en todas las palabras y considera el contexto de la palabra utilizada.
 
 
-### ¿Qué espera obtener como resultado al aplicarlo? (Resultados Esperados)
+## ¿Qué espera obtener como resultado al aplicarlo? (Resultados Esperados)
 
 
 

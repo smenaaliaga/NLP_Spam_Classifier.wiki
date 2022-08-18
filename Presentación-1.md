@@ -2,25 +2,23 @@
 
 ## ¿En qué consiste el método que utilizará? (Descripción de la Técnica a Implementar)
 
-El método a implementar se basa en:
+1) Recopilación de los datos
 
-1 Recopilación de los datos
+2.1) Embedding tradicional
 
-2.1 Embedding tradicional
+2.1.1) Preprocesamiento de texto para métodos de embedding tradicional
 
-2.1.1 Preprocesamiento de texto para métodos de embedding tradicional
+2.1.2) Aplicación de embedding
 
-2.1.2 Aplicación de embedding
+2.2) BERT
 
-2.2 BERT
+2.2.1) Preprocesamiento de texto para BERT
 
-2.2.1 Preprocesamiento de texto para BERT
+2.2.2) Aplicación de BERT
 
-2.2.2 Aplicación de BERT
+3) Ajuste y entrenamiento de modelos de clasificación de Machine Learning y Deep Learning
 
-3 Ajuste y entrenamiento de modelos de clasificación de Machine Learning y Deep Learning
-
-4 Comparación de resultados entre métodos embeding y modelos de clasificación
+4) Comparación de resultados entre métodos embeding y modelos de clasificación
 
 ## ¿En qué otras aplicaciones similares se ha aplicado? (Estado del Arte)
 

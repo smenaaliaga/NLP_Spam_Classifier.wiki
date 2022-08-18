@@ -22,17 +22,17 @@ Los modelos tradicionales de __embedding__ tal como **TF-IDF**, **Bag of Words**
 
 [3] Wang, G., Lu, T., Yin, H., Liu, B., Zeng, X., Dong, P., Li, W., Zhang, C., Zhou, J. (2021). "SMS Spam Detection Using Machine Learning." Journal of Physics: Conference Series, 1797(1), 012017.
 
-- [4] J’anez-Martino, F., FIDALGO, E., Gonz’alez-Mart’inez, S.,Velasco-Mata, J. (2020). "Classification of Spam Emails through Hierarchical Clustering and Supervised Learning."
+[4] J’anez-Martino, F., FIDALGO, E., Gonz’alez-Mart’inez, S.,Velasco-Mata, J. (2020). "Classification of Spam Emails through Hierarchical Clustering and Supervised Learning."
 
-- [5] Gadde, S., Lakshmanarao, A., Satyanarayana, S. (2021). "SMS Spam Detection using Machine Learning and Deep Learning Techniques." 2021 7th International Conference on Advanced Computing and Communication Systems, ICACCS 2021, 358–362. 
+[5] Gadde, S., Lakshmanarao, A., Satyanarayana, S. (2021). "SMS Spam Detection using Machine Learning and Deep Learning Techniques." 2021 7th International Conference on Advanced Computing and Communication Systems, ICACCS 2021, 358–362. 
 
-- [6] Tida, V. S., Hsu, S. H. (2022). "Universal Spam Detection using Transfer Learning of BERT Model." Proceedings of the 55th Hawaii International Conference on System Sciences.
+[6] Tida, V. S., Hsu, S. H. (2022). "Universal Spam Detection using Transfer Learning of BERT Model." Proceedings of the 55th Hawaii International Conference on System Sciences.
 
-- [7] Sahmoud, T., Mikki, Dr. M. (2022). "Spam Detection Using BERT."
+[7] Sahmoud, T., Mikki, Dr. M. (2022). "Spam Detection Using BERT."
 
-- [8] AbdulNabi, I., Yaseen, Q. (2021). "Spam Email Detection Using Deep Learning Techniques." Procedia Computer Science, 184, 853–858.
+[8] AbdulNabi, I., Yaseen, Q. (2021). "Spam Email Detection Using Deep Learning Techniques." Procedia Computer Science, 184, 853–858.
 
-- [9] Rojas-Galeano, S. (2021). "Using BERT Encoding to Tackle the Mad-lib Attack in SMS Spam Detection." 
+[9] Rojas-Galeano, S. (2021). "Using BERT Encoding to Tackle the Mad-lib Attack in SMS Spam Detection." 
 
 
 - ¿Cuáles son sus supuestos y Alcances? (Supuestos y Alcances)

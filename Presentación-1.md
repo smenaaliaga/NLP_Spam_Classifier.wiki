@@ -61,7 +61,11 @@ Los modelos tradicionales de _embedding_ tal como **TF-IDF**, **Bag of Words** o
 
 ## ¿Qué espera obtener como resultado al aplicarlo? (Resultados Esperados)
 
+# Implementaciones
 
+- LSTM : [link](https://www.analyticsvidhya.com/blog/2021/05/sms-spam-detection-using-lstm-a-hands-on-guide/)
+- Machine Learning : [link](https://keras.io/examples/nlp/fnet_classification_with_keras_nlp/)
+- FNet : [link](https://www.analyticsvidhya.com/blog/2021/05/sms-spam-detection-using-lstm-a-hands-on-guide/)
 
 # Hallazgos
 
